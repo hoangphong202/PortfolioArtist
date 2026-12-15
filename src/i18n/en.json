@@ -47,7 +47,7 @@
   "workImageAlt": "{{company}} work sample {{number}}",
   "items": {
     "fullbridge": {
-      "year": "2025 — PRESENT",
+      "year": "08/2026 — PRESENT",
       "role": "DPP DESIGNER",
       "description": "Prepare and refine DPP design files, making sure they meet technical requirements before production.",
       "responsibilities": [
@@ -214,6 +214,23 @@
       "dev": "Web Projects"
     }
   },
+
+"devModal": {
+  "close": "Close modal",
+  "imageAlt": "{{title}} - image {{number}}",
+  "previousImage": "Previous image",
+  "nextImage": "Next image",
+  "viewImage": "View image {{number}}",
+  "projectLabel": "PROJECT",
+  "technology": "TECHNOLOGY",
+  "liveDemo": "Live Demo",
+  "frontend": "Frontend",
+  "backend": "Backend",
+  "githubNotice": "Source code available on GitHub"
+},
+
+
+
 
   "illustration": {
     "imageAlt": "Illustration artwork",

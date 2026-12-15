@@ -29,7 +29,7 @@
   "workImageAlt": "Sản phẩm {{number}} tại {{company}}",
   "items": {
     "fullbridge": {
-      "year": "2025 — HIỆN TẠI",
+      "year": "08/2026 — HIỆN TẠI",
       "role": "DPP DESIGNER",
       "description": "Phụ trách chuẩn bị và chỉnh sửa file thiết kế DPP, đảm bảo các file đáp ứng yêu cầu kỹ thuật trước khi đưa vào sản xuất.",
       "responsibilities": [
@@ -213,6 +213,26 @@
       "dev": "Dự án Web"
     }
   },
+
+
+  
+"devModal": {
+  "close": "Đóng cửa sổ",
+  "imageAlt": "{{title}} - hình {{number}}",
+  "previousImage": "Ảnh trước",
+  "nextImage": "Ảnh tiếp theo",
+  "viewImage": "Xem ảnh số {{number}}",
+  "projectLabel": "DỰ ÁN",
+  "technology": "CÔNG NGHỆ SỬ DỤNG",
+  "liveDemo": "Xem bản demo",
+  "frontend": "Front-end",
+  "backend": "Back-end",
+  "githubNotice": "Mã nguồn có trên GitHub"
+},
+
+
+
+
 
   "illustration": {
     "imageAlt": "Tác phẩm minh họa",
