@@ -3,14 +3,21 @@ import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import styles from "./PortfolioIntro.module.css";
 
+const INTRO_IMAGE =
+  "https://res.cloudinary.com/djwcmwmy1/image/upload/f_auto,q_auto:good,w_1400/v1797326856/1_zmsofe.png";
+
 function PortfolioIntro({
-  artworkSrc = "/images/artist-intro.jpg",
-duration = 6500,
+  artworkSrc = INTRO_IMAGE,
+  duration = 6500,
 }) {
   const [visible, setVisible] = useState(true);
 
+  // INTRO DURATION
   useEffect(() => {
-    const timer = setTimeout(() => setVisible(false), duration);
+    const timer = setTimeout(() => {
+      setVisible(false);
+    }, duration);
+
     return () => clearTimeout(timer);
   }, [duration]);
 
@@ -33,10 +40,7 @@ duration = 6500,
           <div className={styles.ambientLight} />
 
           {/* TOP BAR */}
-          <header className={styles.topBar}>
-            {/* <span>PERSONAL PORTFOLIO</span>
-            <span>2026 — CREATIVE WORKS</span> */}
-          </header>
+          <header className={styles.topBar} />
 
           <main className={styles.scene}>
             {/* TITLE */}
@@ -135,8 +139,8 @@ duration = 6500,
                 opacity: 1,
               }}
               transition={{
-                delay: 2.8,
                 duration: 1.9,
+                delay: 2.8,
                 ease: [0.76, 0, 0.24, 1],
               }}
             >
@@ -144,6 +148,8 @@ duration = 6500,
                 src={artworkSrc}
                 alt="Anime digital artwork"
                 className={styles.artwork}
+                loading="eager"
+                fetchPriority="high"
                 initial={{
                   scale: 1.2,
                   filter: "brightness(0.65)",
@@ -153,7 +159,6 @@ duration = 6500,
                   filter: "brightness(1)",
                 }}
                 transition={{
-                  delay: 3.3,
                   duration: 2.5,
                   ease: [0.22, 1, 0.36, 1],
                 }}

@@ -82,6 +82,16 @@ const illustrations = [
   { src: g6, category: "game" },
   { src: g7, category: "game" },
 
+
+  { src: "https://res.cloudinary.com/djwcmwmy1/image/upload/v1797326856/1_zmsofe.png", 
+    category: "character" 
+  },
+  { src: "https://res.cloudinary.com/djwcmwmy1/image/upload/v1793812381/na_tb3zgc.png", 
+    category: "character" 
+  },
+  { src: "https://res.cloudinary.com/djwcmwmy1/image/upload/v1793813974/67a5210335f2b2951e055151fb1fc282_hds1vk.png", 
+    category: "character" 
+  },
   { src: char21, category: "character" },
   { src: char17, category: "character" },
   { src: char19, category: "character" },
